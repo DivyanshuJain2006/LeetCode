@@ -399,6 +399,7 @@
 | [1704-determine-if-string-halves-are-alike](https://github.com/DivyanshuJain2006/LeetCode/tree/main/1704-determine-if-string-halves-are-alike/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/DivyanshuJain2006/LeetCode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/DivyanshuJain2006/LeetCode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/DivyanshuJain2006/LeetCode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2182-construct-string-with-repeat-limit](https://github.com/DivyanshuJain2006/LeetCode/tree/main/2182-construct-string-with-repeat-limit/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/DivyanshuJain2006/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/DivyanshuJain2006/LeetCode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
